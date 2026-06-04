@@ -1,17 +1,12 @@
 {
   "name": "easypos",
   "version": "1.0.0",
-  "description": "AI-powered Cloud-Based POS + Inventory + Accounting System",
+  "description": "AI-powered Cloud-Based POS + Inventory + Accounting System (Next.js + MongoDB)",
   "scripts": {
-    "server": "cd server && node server.js",
-    "client": "cd next-app && npm run dev",
     "dev": "cd next-app && npm run dev",
     "build": "cd next-app && npm run build",
-    "install-all": "cd server && npm install && cd ../next-app && npm install",
     "start": "cd next-app && npm run start",
+    "install-all": "cd next-app && npm install",
     "postinstall": "cd next-app && npm install"
-  },
-  "devDependencies": {
-    "concurrently": "^8.2.0"
   }
 }
